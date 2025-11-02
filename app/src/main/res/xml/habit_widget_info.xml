@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android">
+    <initialLayout>@layout/habit_widget</initialLayout>
+    <minWidth>250dp</minWidth>
+    <minHeight>40dp</minHeight>
+    <updatePeriodMillis>1800000</updatePeriodMillis>
+    <widgetCategory>home_screen</widgetCategory>
+</appwidget-provider>
